@@ -1,5 +1,7 @@
 # Using Vigil Day to Day
 
+![Current Vigil desktop UI](images/vigil-current.png)
+
 ## The main screens
 
 Vigil's day-to-day workflow revolves around four screens:
@@ -10,6 +12,10 @@ Vigil's day-to-day workflow revolves around four screens:
 - Settings
 
 The Help tab is a built-in reference, but the first four are where operators spend most of their time.
+
+The screenshot above is representative of the normal operator flow: select a
+process-centered row on the left, then use the Inspector on the right to decide
+whether to observe, suspend, block, isolate, or preserve evidence.
 
 ## Activity
 

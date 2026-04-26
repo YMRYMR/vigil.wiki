@@ -11,6 +11,12 @@ Vigil watches the local machine's network activity and tries to answer four ques
 
 That means Vigil is both a monitoring tool and a controlled response tool. It does not just list sockets. It enriches them with process, path, parent, publisher, reputation, timing, and persistence context, then makes that context visible in the UI.
 
+![Current Vigil desktop UI](images/vigil-current.png)
+
+If you are reading this for the first time, that screenshot is a useful mental
+anchor: Vigil is meant to help you investigate from one place instead of
+jumping between a socket list, a process explorer, and a firewall tool.
+
 ## What Vigil does not promise
 
 Vigil does not claim that every alert is a confirmed compromise. The project is explicit about using explainable heuristics rather than opaque certainty. A high score means "investigate and possibly contain," not "malware proven."

@@ -1,11 +1,19 @@
 # Vigil Wiki
 
+![Vigil logo](images/vigil-logo.png)
+
 Vigil is a cross-platform endpoint defense tool for Windows, Linux, and macOS. It watches live network and process activity on the local machine, explains why something looks risky, and can take reversible containment actions when the operator decides intervention is warranted.
 
 This wiki is meant to work for two audiences at the same time:
 
 - a practitioner who wants enough detail to understand Vigil's detection model, trust boundaries, platform backends, and containment semantics
 - a non-specialist operator who needs clear guidance on installation, safe day-to-day use, and what to do when Vigil raises an alert
+
+![Current Vigil desktop UI](images/vigil-current.png)
+
+The screenshot above shows the current process-first desktop interface: Activity
+and Alerts on the left, the selected process and connection context on the
+right, and the operator controls surfaced in the same working view.
 
 ## Start here
 
